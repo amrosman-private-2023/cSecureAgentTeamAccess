@@ -1,10 +1,9 @@
 # IDMC-Vendor-Portal: Read Before Your Setup
-
-1- USER_MANUAL.md --> End user manual
-2- ARCHITECTURE.md --> Architecture Document
-3- DEPLOYMENT.md --> Detail on how to deply the solution 
-3- dev-setup-mac.sh --> setup script for Linux / Mac
-4- dev-setup-windows.ps1 --> setup script for Windows
+  - USER_MANUAL.md --> End user manual
+  - ARCHITECTURE.md --> Architecture Document
+  - DEPLOYMENT.md --> Detail on how to deply the solution
+  - dev-setup-mac.sh --> setup script for Linux / Mac
+  - dev-setup-windows.ps1 --> setup script for Windows
 
 
 Notes: 
