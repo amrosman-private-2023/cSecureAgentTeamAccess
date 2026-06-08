@@ -1,2 +1,2 @@
-# IDMC-Vendor-Portal-backup copy
+# IDMC-Vendor-Portal
 
