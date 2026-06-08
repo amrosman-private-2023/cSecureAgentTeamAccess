@@ -4,6 +4,7 @@
   - DEPLOYMENT.md --> Detail on how to deply the solution
   - dev-setup-mac.sh --> setup script for Linux / Mac
   - dev-setup-windows.ps1 --> setup script for Windows
+  - after the script runs, it will echo instructions on how to run the servers
 
 
 Notes: 
