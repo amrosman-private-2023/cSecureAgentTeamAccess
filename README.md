@@ -1,3 +1,6 @@
+# The IDMC Vendor Portal for Secure Agent Updates
+The tool will allow developers to access the IDMC Secure Agent directories through the GUI based on their credentials to allow different teams for adding / removing add-ons and drivers.
+
 # IDMC-Vendor-Portal: Read Before Your Setup
   - USER_MANUAL.md --> End user manual
   - ARCHITECTURE.md --> Architecture Document
